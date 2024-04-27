@@ -1,5 +1,3 @@
-# PropFusion User Guide
-
 Welcome to the user guide for the PropFusion plugin for Figma! The plugin is designed to streamline the process of moving component set designs from Figma to various development environments including Typescript, React, Angular, and Flutter. Below is a detailed guide on how to use the plugin.
 
 - [VIDEO HERE]
